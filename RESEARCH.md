@@ -28,6 +28,24 @@ redirect such as `goto.target.com/...?u=<encoded target.com URL>`). I decoded th
 ship the clean retailer URL — `amazon.com/dp/<ASIN>`, `walmart.com/ip/<slug>/<id>`,
 `target.com/p/<slug>/-/A-<id>`, `bestbuy.com/product/...` — with no affiliate tag.
 
+## Checking a price at the store itself
+
+The bounty allows a price read either at the store or in a deals source that names the store. I
+tried the store pages directly first. The big retailers refuse an automated read: Amazon, Walmart,
+Target, Best Buy, B&H Photo and Newegg all answered 403 Forbidden, so for those the price on this
+site is the one a named deals desk published for that store's product page, and each deal says
+which desk and when.
+
+One store page did answer, and it confirmed both the product and the price mechanism:
+
+- **Baggu Standard Reusable Bag** — read directly at https://baggu.com/products/standard-baggu-mercado
+  on 2026-11-28 (17:0xZ): the bag lists at **$16**, with a **25% sitewide discount applied at
+  checkout**. That matches the $12 / $16 figures S10 published, and it adds a condition S10 did not
+  mention: the $12 only appears in the basket. The site now carries that condition on the deal.
+
+That check is also why the site has a `cond` field at all: where a sale price depends on a code or
+a checkout discount rather than a marked-down tag, a shopper needs to know before they click.
+
 ## Store sale windows (S11 — dates, not prices)
 
 A shopper needs to know how long a price has left, so each deal page shows its store's announced

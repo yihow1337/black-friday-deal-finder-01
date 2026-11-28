@@ -17,6 +17,7 @@ export function renderDetail(deal) {
       <span class="off-big">−${deal.pct}%</span>
     </p>
     <p class="detail-sum">You keep ${saving(deal.price, deal.was)} against the ${money(deal.was)} ${esc(deal.storeName)} shows as the usual price.</p>
+    ${deal.condition ? `<p class="condition"><b>Before you buy:</b> ${esc(deal.condition)}</p>` : ''}
     <p><a class="btn go-big" href="${esc(deal.url)}" target="_blank" rel="noopener noreferrer">Open this product at ${esc(deal.storeName)} ↗</a></p>
   </header>
 

@@ -580,6 +580,18 @@ a:hover { color: #a9ccff; }
   overflow-wrap: anywhere;
 }
 
+.condition {
+  margin: 0 0 16px;
+  padding: 9px 12px;
+  border-left: 3px solid var(--sky);
+  background: #121c30;
+  border-radius: 0 9px 9px 0;
+  font-size: 14px;
+  color: #d6e2f8;
+}
+
+.cond-tag { color: var(--sky); }
+
 .muted-note {
   color: var(--muted);
   font-size: 12px;

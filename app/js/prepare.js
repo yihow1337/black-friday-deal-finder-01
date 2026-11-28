@@ -32,6 +32,7 @@ export function prepareDeals(rows) {
       checked: source.read,
       verdict,
       evidence,
+      condition: row.cond ?? '',
       rivals: [],
       cheapest: true,
       search: `${row.n} ${store.name} ${CATEGORIES[row.c] ?? ''} ${verdict.label}`.toLowerCase(),

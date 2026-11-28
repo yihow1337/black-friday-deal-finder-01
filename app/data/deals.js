@@ -11,6 +11,8 @@
 //   w   usual / list price the store showed, USD
 //   u   the store's own product URL (affiliate redirects decoded, tracking tags stripped)
 //   src source id           -> SOURCES in catalog.js, which carries the read time
+//   cond a condition a shopper must meet to pay the sale price (a checkout discount, a code),
+//        recorded only where a source or the store's own page states one
 //   f   evidence flag, only where a source said so or a cross-store check proved it:
 //         'low'    the source states this is the lowest price it has recorded
 //         'padded' the "usual" price does not hold up (another store shows a lower one)
@@ -206,7 +208,7 @@ export const DEALS = [
   { n: 'Hulken Original Rolling Tote (medium)', s: 'target', c: 'bags', p: 88, w: 110, u: 'https://www.target.com/p/hulken-original-rolling-tote-bag-medium/-/A-1011789305', src: 'S7' },
   { n: 'Bagsmart Expandable Puffy Tote', s: 'amazon', c: 'bags', p: 22.6, w: 29.99, u: 'https://www.amazon.com/dp/B0DHYZ2GFK', src: 'S8' },
   { n: "Lands' End Canvas Pocket Tote", s: 'landsend', c: 'bags', p: 29.56, w: 39.95, u: 'https://www.landsend.com/products/canvas-pocket-tote/id_299717', src: 'S10' },
-  { n: 'Baggu Standard Reusable Bag', s: 'baggu', c: 'bags', p: 12, w: 16, u: 'https://baggu.com/products/standard-baggu-mercado', src: 'S10' },
+  { n: 'Baggu Standard Reusable Bag', s: 'baggu', c: 'bags', p: 12, w: 16, u: 'https://baggu.com/products/standard-baggu-mercado', src: 'S10', cond: 'The bag still lists at $16: the 25% is a sitewide discount applied at checkout, so $12 only appears in the basket. Confirmed on Baggu’s own product page.' },
 
   // --- Toys & LEGO -----------------------------------------------------------------------------
   { n: 'LEGO Botanicals Succulents', s: 'amazon', c: 'toys', p: 27.99, w: 49.99, u: 'https://www.amazon.com/dp/B09Q4GWMZQ', src: 'S1' },

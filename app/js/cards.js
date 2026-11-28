@@ -19,7 +19,7 @@ export function dealCard(deal) {
     <s class="was">${money(deal.was)}</s>
     <span class="save">save ${saving(deal.price, deal.was)}</span>
   </p>
-  <p class="card-check">${esc(deal.catLabel)} · price read ${esc(shortCheckedAt(deal.checked))} · ${esc(deal.source.desk)}${rival}</p>
+  <p class="card-check">${esc(deal.catLabel)} · price read ${esc(shortCheckedAt(deal.checked))} · ${esc(deal.source.desk)}${deal.condition ? ' · <span class="cond-tag">condition applies</span>' : ''}${rival}</p>
   <p class="card-links">
     <a class="go" href="${esc(deal.url)}" target="_blank" rel="noopener noreferrer">Open at ${esc(deal.storeName)} ↗</a>
     <a class="why" href="#/deal/${esc(deal.id)}">Price check</a>
