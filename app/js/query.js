@@ -1,6 +1,8 @@
 // The one place a shopper's search box, menus and sort turn into a list of deals.
 // Pure: it takes the prepared deals and the query, and returns a new array.
 
+import { VERDICTS } from './verdict.js';
+
 export const EMPTY_QUERY = { text: '', store: 'all', cat: 'all', minOff: 0, verdict: 'all', sort: 'best' };
 
 export const SORTS = [
@@ -64,6 +66,6 @@ export function describeQuery(query, stores, cats) {
   if (query.cat !== 'all') parts.push(cats.find((c) => c.value === query.cat)?.label ?? query.cat);
   if (query.store !== 'all') parts.push(stores.find((s) => s.value === query.store)?.label ?? query.store);
   if (query.minOff > 0) parts.push(`${query.minOff}% off or more`);
-  if (query.verdict !== 'all') parts.push(`graded ${query.verdict}`);
+  if (query.verdict !== 'all') parts.push(`graded ${VERDICTS[query.verdict]?.label ?? query.verdict}`);
   return parts;
 }

@@ -38,6 +38,7 @@ export function renderDetail(deal) {
       <dt>Discount</dt><dd>${deal.pct}% (${money(deal.was)} − ${money(deal.price)} = ${saving(deal.price, deal.was)})</dd>
       <dt>Aisle</dt><dd>${esc(deal.catLabel)}</dd>
       <dt>Price read at</dt><dd>${esc(checkedAt(deal.checked))}</dd>
+      ${deal.storeSale ? `<dt>Sale window</dt><dd>${esc(deal.storeSale)} <span class="muted-note">(the store's announced dates, not a price)</span></dd>` : ''}
       <dt>Read where</dt><dd>${esc(deal.source.desk)} — “${esc(deal.source.title)}”<br><a href="${esc(deal.source.url)}" target="_blank" rel="noopener noreferrer">${esc(deal.source.url)} ↗</a></dd>
     </dl>
     <p class="fineprint">Prices move during Cyber Week. Pricefinch shows the price as it stood when it was read, never a guess at today's — check the store page before you pay.</p>

@@ -580,6 +580,11 @@ a:hover { color: #a9ccff; }
   overflow-wrap: anywhere;
 }
 
+.muted-note {
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .fineprint {
   margin: 14px 0 0;
   font-size: 12.5px;

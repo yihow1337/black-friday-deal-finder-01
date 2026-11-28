@@ -1,13 +1,17 @@
 // Lookup tables for deals.js: the stores a deal can sit at, the aisles it can sit in, and the
 // deals desks Pricefinch read the prices from, each with the moment it was read (UTC).
+//
+// `sale` is the store's own announced Black Friday window, read from the published store sale
+// calendars in SOURCES.S11. Only the five stores that announced one carry it; the rest leave it
+// out rather than have the site guess a date a shopper would plan around.
 
 export const STORES = {
-  amazon: { name: 'Amazon', host: 'amazon.com' },
-  walmart: { name: 'Walmart', host: 'walmart.com' },
-  target: { name: 'Target', host: 'target.com' },
-  bestbuy: { name: 'Best Buy', host: 'bestbuy.com' },
+  amazon: { name: 'Amazon', host: 'amazon.com', sale: 'Black Friday Week runs 19–30 Nov, straight into Cyber Monday.' },
+  walmart: { name: 'Walmart', host: 'walmart.com', sale: 'Black Friday event runs 23–29 Nov; an online-only Cyber Monday event follows 30 Nov–2 Dec.' },
+  target: { name: 'Target', host: 'target.com', sale: 'Black Friday sale runs 22–29 Nov; Target then price-matches its own prices through 24 Dec.' },
+  bestbuy: { name: 'Best Buy', host: 'bestbuy.com', sale: 'Main sale ran 19–28 Nov; Cyber Sunday and Monday follow 29–30 Nov, then Cyber Week 1–6 Dec.' },
   bhphoto: { name: 'B&H Photo', host: 'bhphotovideo.com' },
-  newegg: { name: 'Newegg', host: 'newegg.com' },
+  newegg: { name: 'Newegg', host: 'newegg.com', sale: 'Black November runs through 30 Nov.' },
   dell: { name: 'Dell', host: 'dell.com' },
   ulta: { name: 'Ulta Beauty', host: 'ulta.com' },
   ugg: { name: 'Ugg', host: 'ugg.com' },
@@ -100,5 +104,12 @@ export const SOURCES = {
     title: "61+ Deals Under $50 We're Adding to Cart for Black Friday 2026",
     url: 'https://www.nbcnews.com/select/shopping/black-friday-2026-deals-under-50-rcna611475',
     read: '2026-11-28T01:50Z',
+  },
+  // Not a price: the published store sale calendars, used only for the sale windows above.
+  S11: {
+    desk: 'Store sale calendars',
+    title: 'When Black Friday 2026 sales start and end at Amazon, Walmart, Best Buy, Target and more',
+    url: 'https://www.digitalcitizen.life/black-friday-2026-sale-dates-end-times-amazon-walmart-best-buy-target-steam-playstation/',
+    read: '2026-11-28T17:04Z',
   },
 };

@@ -28,6 +28,24 @@ redirect such as `goto.target.com/...?u=<encoded target.com URL>`). I decoded th
 ship the clean retailer URL — `amazon.com/dp/<ASIN>`, `walmart.com/ip/<slug>/<id>`,
 `target.com/p/<slug>/-/A-<id>`, `bestbuy.com/product/...` — with no affiliate tag.
 
+## Store sale windows (S11 — dates, not prices)
+
+A shopper needs to know how long a price has left, so each deal page shows its store's announced
+Black Friday window. These are dates, never prices, and only the five stores that published one
+carry it; the other nine show no window rather than have the site invent a deadline.
+
+Read 2026-11-28T17:04Z from the published store sale calendars
+(https://www.digitalcitizen.life/black-friday-2026-sale-dates-end-times-amazon-walmart-best-buy-target-steam-playstation/,
+corroborated by shopping.yahoo.com's "When do Black Friday sales end?"):
+
+| store | announced window |
+|-------|------------------|
+| Amazon | Black Friday Week 19–30 Nov, running straight into Cyber Monday |
+| Walmart | 23–29 Nov, then an online-only Cyber Monday event 30 Nov–2 Dec |
+| Target | 22–29 Nov, then Target price-matches its own prices through 24 Dec |
+| Best Buy | main sale 19–28 Nov; Cyber Sunday/Monday 29–30 Nov; Cyber Week 1–6 Dec |
+| Newegg | Black November through 30 Nov |
+
 ## How I grade "is it really a deal"
 
 Four verdicts, each with the evidence that produced it. Nothing is graded by vibe.

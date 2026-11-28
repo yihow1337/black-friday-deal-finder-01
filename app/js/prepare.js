@@ -20,6 +20,7 @@ export function prepareDeals(rows) {
       store: row.s,
       storeName: store.name,
       storeHost: store.host,
+      storeSale: store.sale ?? '',
       cat: row.c,
       catLabel: CATEGORIES[row.c] ?? row.c,
       price: row.p,
